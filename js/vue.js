@@ -1,7 +1,7 @@
 const app = Vue.createApp({
 data() {
 return {
-    message: "Moved css and js into their own folders/files"
+    message: "Hello world"
 }
 }
 })
