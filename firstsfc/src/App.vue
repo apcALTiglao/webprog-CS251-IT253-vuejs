@@ -1,6 +1,17 @@
 <template>
-  <h1>Hello World!</h1>
+  <h1>{{ message }}</h1>
+  <h2> Added this line via github.dev VS Code </h2>
+
 </template>
 
-<script></script>
+<script>
+export default {
+  data() {
+    return {
+      message: 'Hello Anthony Llanes Tiglao'
+    };
+  }
+};
+</script>
+
 <style></style>
